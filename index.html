@@ -4,116 +4,114 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f3ea">
     <title>חזור לנגן בגיטרה - שיעור מיני במתנה | נדב וקסלר</title>
     <meta name="description" content="שיעור גיטרה ממוקד לאנשי הייטק ועסוקים. חזור לנגן תוך 6 דקות.">
 
     <!-- Google Fonts: Heebo for clean, modern Hebrew -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="container">
+    <main class="page">
 
-        <div class="header-span">
-            <span class="subtitle">לאנשי הייטק ואנשים עסוקים</span>
-            <h1>הגיטרה שלך הייתה בקייס יותר מדי זמן, בוא נתקן את זה ב-6 דק'</h1>
+        <div class="photo">
+            <img src="laying-web.jpg" alt="נדב שוכב על ספה עם גיטרה חשמלית ומחייך" width="1800" height="1200">
         </div>
 
-        <!-- Copy Section -->
         <div class="content">
-            <p class="subheadline">שיעור גיטרה ממוקד קצר ולעניין, שיכווין לך את הדרך לחזור לנגן בהנאה</p>
 
-            <div class="features">
-                <div class="feature-item">
-                    <div class="feature-title">אין לך זמן?</div>
-                    <div class="feature-desc">השיעור בנוי ללו"ז צפוף. 6 דקות ואתה מנגן.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">חלוד בטירוף?</div>
-                    <div class="feature-desc">אחרי השיעור אתה תרגיש משומן יותר.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-title">צריך הכוונה?</div>
-                    <div class="feature-desc">זה הצעד הראשון שלך לפני שאתה מתחייב לתהליך גדול יותר.</div>
-                </div>
-            </div>
+            <p class="kicker">לאנשי הייטק ואנשים עסוקים</p>
+            <h1>הגיטרה שלך הייתה בקייס יותר מדי זמן</h1>
+            <p class="subheadline">בוא נתקן את זה ב-6 דק'</p>
 
-            <div class="guarantee-box">
-                <strong>אחריות מלאה:</strong> אם לא תרגיש 2x ביטחון על הגיטרה אחרי 6 הדקות האלה, אני אתקשר אליך אישית
-                להדריך ולייעץ לך.
-            </div>
+            <ul class="features">
+                <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.5 2" /></svg>
+                    <strong>אין לך זמן?</strong>
+                    <span>6 דקות ואתה מנגן</span>
+                </li>
+                <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6.5 6.6 6.5 11.3a6.500 6.500 0 0 1-13 0C5.500 9.600 12 3 12 3z" /><path d="M9 14.5a3 3 0 0 0 3 3" /></svg>
+                    <strong>חלוד בטירוף?</strong>
+                    <span>אתה תרגיש משומן יותר</span>
+                </li>
+                <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M15.5 8.5l-2 5-5 2 2-5z" /></svg>
+                    <strong>צריך הכוונה?</strong>
+                    <span>צעד ראשון לפני תהליך</span>
+                </li>
+            </ul>
 
             <div class="form-box">
-                <div id="form-success" style="display:none; padding: 40px 20px; text-align: center; background: rgba(255, 255, 255, 0.03); border: 1px solid var(--accent); border-radius: 12px; color: #ffffff; margin-bottom: 20px; animation: fadeIn 0.5s ease-out; backdrop-filter: blur(10px);">
-                    <div style="font-size: 3rem; margin-bottom: 20px;">🎸</div>
-                    <h2 style="margin-bottom: 15px; color: var(--accent); font-size: 2rem;">יש לנו את זה!</h2>
-                    <p style="font-size: 1.2rem; line-height: 1.6; color: var(--text-main);">קיבלתי את הפרטים שלך, וברגע הראשון שאתפנה אני שולח לך את השיעור למייל :)</p>
-                </div>
-                <div id="form-error" data-fs-error style="display:none; padding: 20px; text-align: center; background: rgba(248, 113, 113, 0.1); border: 1px solid #f87171; border-radius: 8px; color: #f87171; margin-bottom: 20px;">
-                    אופס! קרתה שגיאה. אנא נסה שוב מאוחר יותר.
-                </div>
+                <!-- action/method: גיבוי, כדי שליד לא ילך לאיבוד אם הסקריפט לא נטען -->
+                <form id="contact-form" action="https://formspree.io/f/xpqlvbga" method="POST">
 
-                <form id="contact-form">
-
-                    <div class="form-group">
-                        <label for="name">שם מלא</label>
-                        <input type="text" id="name" name="name" placeholder="ישראל ישראלי" required data-fs-field>
-                        <span data-fs-error="name" style="color: #f87171; font-size: 0.8rem; margin-top: 4px;"></span>
+                    <div class="field">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4.5 20c1-3.8 4-5.5 7.500-5.500s6.500 1.700 7.500 5.500" /></svg>
+                        <input type="text" name="name" placeholder="שם מלא" aria-label="שם מלא" autocomplete="name" required data-fs-field>
                     </div>
+                    <span class="field-error" data-fs-error="name"></span>
 
-                    <div class="form-group">
-                        <label for="phone">טלפון</label>
-                        <input type="tel" id="phone" name="phone" placeholder="050-1234567" required data-fs-field>
-                        <span data-fs-error="phone" style="color: #f87171; font-size: 0.8rem; margin-top: 4px;"></span>
+                    <div class="field">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.500h3l1.500 4.500-2 1.500a12 12 0 0 0 5.500 5.500l1.500-2 4.500 1.500v3a2 2 0 0 1-2 2C11 19.500 4.500 13 4.500 5.500a2 2 0 0 1 2-2z" /></svg>
+                        <input type="tel" name="phone" placeholder="טלפון" aria-label="טלפון" autocomplete="tel" required data-fs-field>
                     </div>
+                    <span class="field-error" data-fs-error="phone"></span>
 
-                    <div class="form-group">
-                        <label for="email">אימייל</label>
-                        <input type="email" id="email" name="email" placeholder="name@company.com" required data-fs-field>
-                        <span data-fs-error="email" style="color: #f87171; font-size: 0.8rem; margin-top: 4px;"></span>
+                    <div class="field">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500" /><path d="M4 7.500l8 6 8-6" /></svg>
+                        <input type="email" name="email" placeholder="אימייל" aria-label="אימייל" autocomplete="email" required data-fs-field>
                     </div>
+                    <span class="field-error" data-fs-error="email"></span>
 
                     <button type="submit" class="cta-button" data-fs-submit-btn>קבל גישה לשיעורון עכשיו!</button>
-
-                    <span class="micro-copy">ללא אשראי. ללא התחייבות לטווח ארוך. נטו שיעור.</span>
                 </form>
+
+                <div id="form-success" role="status">
+                    <div class="success-emoji">🎸</div>
+                    <h2>יש לנו את זה!</h2>
+                    <p>קיבלתי את הפרטים שלך, וברגע הראשון שאתפנה אני שולח לך את השיעור למייל :)</p>
+                </div>
+
+                <div id="form-error" data-fs-error hidden>אופס! קרתה שגיאה. אנא נסה שוב מאוחר יותר.</div>
             </div>
 
-            <script>
-                window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
-                formspree('initForm', { 
-                    formElement: '#contact-form', 
-                    formId: 'xpqlvbga',
-                    onSuccess: function() {
-                        // Hide form components
-                        document.getElementById('contact-form').style.display = 'none';
-                        const microCopy = document.querySelector('.micro-copy');
-                        if (microCopy) microCopy.style.display = 'none';
-                        
-                        // Show success message
-                        const successMsg = document.getElementById('form-success');
-                        successMsg.style.display = 'block';
-                        
-                        // Ensure it's scrolled into view if needed
-                        successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                    }
-                });
-            </script>
-            <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+            <p class="guarantee">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.500 3v5.500c0 4.600-3 8-7.500 9.500-4.500-1.500-7.500-4.900-7.500-9.500V6z" /><path d="M8.500 12l2.500 2.500 4.500-4.500" /></svg>
+                <span>אם לא תרגיש <bdi>2x</bdi> ביטחון על הגיטרה אחרי 6 הדקות האלה, אני אתקשר אליך אישית להדריך ולייעץ לך.</span>
+            </p>
+
+            <div class="micro-copy">
+                <p>ללא אשראי. ללא התחייבות לטווח ארוך. נטו שיעור.</p>
+                <p>בלחיצה על הכפתור אתה מאשר שאחזור אליך</p>
+            </div>
+
         </div>
 
-        <div class="visual-proof" aria-label="תצוגה מקדימה של השיעור">
-            <img src="laying.jpeg" alt="תצוגה מקדימה" loading="lazy" style="width:100%; height:auto; display:block;">
-        </div>
+    </main>
 
+    <script>
+        window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+        formspree('initForm', {
+            formElement: '#contact-form',
+            formId: 'xpqlvbga',
+            onSuccess: function () {
+                // Hide form components
+                document.getElementById('contact-form').style.display = 'none';
+                document.querySelector('.micro-copy').style.display = 'none';
 
-
-    </div>
+                // Show success message
+                document.getElementById('form-success').style.display = 'block';
+            }
+        });
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
 
 </body>
 
