@@ -264,6 +264,15 @@ input:focus-visible,
 #form-success p {
     font-size: clamp(15px, 2.1dvh, 19px);
     line-height: 1.45;
+    text-wrap: balance;
+}
+
+.watch-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: clamp(10px, 2dvh, 20px);
+    text-decoration: none;
 }
 
 /* ---------- אחריות ושורות קטנות ---------- */
